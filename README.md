@@ -35,5 +35,3 @@ Auteur : Cheikh Ahmadou Bamba FALL · Numéro TP : 8338
 pip install pandas numpy matplotlib scikit-learn jupyter
 jupyter notebook tp_regression_8338.ipynb
 ```
-
-Le fichier `loyers_dakar.csv` doit rester dans le même dossier que le notebook.
